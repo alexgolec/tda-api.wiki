@@ -1,0 +1,2 @@
+The [Getting Started documentation](https://developer.tdameritrade.com/content/getting-started) on TD Ameritrade's developer website, under "Making Your First Request" states:
+> All private, non-commercial use apps are currently limited to 120 requests per minute on all APIs except for Accounts & Trading

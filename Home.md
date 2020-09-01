@@ -2,4 +2,6 @@
 
 This wiki is for anything that isn't in the [official documentation](https://tda-api.readthedocs.io/en/stable/?badge=stable). It's maintained by users for users, so if you know something that isn't listed here, feel free to add it. 
 
-Join our [Discord](https://discord.gg/M3vjtHj) to ask for help or to talk about trading, strategy, technology, or anything else. 
+Join our [Discord](https://discord.gg/M3vjtHj) to ask for help or to talk about trading, strategy, technology, or anything else.
+
+[TD Ameritrade Request Limit Details]

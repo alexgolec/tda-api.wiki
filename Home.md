@@ -4,4 +4,4 @@ This wiki is for anything that isn't in the [official documentation](https://tda
 
 Join our [Discord](https://discord.gg/M3vjtHj) to ask for help or to talk about trading, strategy, technology, or anything else.
 
-[TD Ameritrade Request Limit Details]
+[[TD Ameritrade Request Limit Details]]

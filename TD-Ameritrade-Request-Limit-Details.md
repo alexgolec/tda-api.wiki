@@ -16,7 +16,7 @@ Below is the error TDA returns when you exceed the limit:
 > Response status_code: '429'
 Response text: "error":"Individual App's transactions per seconds restriction reached. Please contact us with further questions"
 
-**NOTE:** Not all of TDA's interface's endpoints implement the rate limiting as alluded to in their statement above.
+**NOTE:** Not all of TDA's interface's endpoints implement the rate limiting as alluded to in the statement TDA made on their Getting Started web page.
 > on all APIs except for Accounts & Trading
 
 ### Links

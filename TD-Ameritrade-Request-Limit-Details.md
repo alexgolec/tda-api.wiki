@@ -16,6 +16,9 @@ Below is the error TDA returns when you exceed the limit:
 > Response status_code: '429'
 Response text: "error":"Individual App's transactions per seconds restriction reached. Please contact us with further questions"
 
+**NOTE:** Not all of TDA interfaces endpoints implement the rate limiting as alluded to in their statement above.
+> on all APIs except for Accounts & Trading
+
 ### Links
 * [tda-api: Add rate limiter to ensure 120 API calls per minute limit is not exceeded. #68](https://github.com/alexgolec/tda-api/issues/68)
 * [TD Ameritrade Developer Website: Getting Started documentation](https://developer.tdameritrade.com/content/getting-started)

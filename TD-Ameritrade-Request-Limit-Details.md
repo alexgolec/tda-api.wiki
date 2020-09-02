@@ -19,6 +19,9 @@ Response text: "error":"Individual App's transactions per seconds restriction re
 **NOTE:** Not all of TDA's interface's endpoints implement the rate limiting as alluded to in the statement TDA made on their Getting Started web page.
 > on all APIs except for Accounts & Trading
 
+### List of Endpoints for Rate Limiting
+* `orders` (tested on 9/2/2020), No per minute rate limiting. However there is a maximum number of orders per month (rumor is the limit is 14790)
+
 ### Links
 * [tda-api: Add rate limiter to ensure 120 API calls per minute limit is not exceeded. #68](https://github.com/alexgolec/tda-api/issues/68)
 * [TD Ameritrade Developer Website: Getting Started documentation](https://developer.tdameritrade.com/content/getting-started)

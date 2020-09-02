@@ -20,7 +20,8 @@ Response text: "error":"Individual App's transactions per seconds restriction re
 > on all APIs except for Accounts & Trading
 
 ### List of Endpoints for Rate Limiting
-* `Client.get_order(order_id, account_id)` (tested on 9/2/2020), No per minute rate limiting. However there is a maximum number of orders per month (rumor is the limit is 14790)
+* `Client.get_order(order_id, account_id)` (tested on 9/2/2020), No per minute rate limiting.
+* There is a maximum number of orders per month (rumor is the limit is 14790)
 
 ### Links
 * [tda-api: Add rate limiter to ensure 120 API calls per minute limit is not exceeded. #68](https://github.com/alexgolec/tda-api/issues/68)

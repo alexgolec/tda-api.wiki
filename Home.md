@@ -7,6 +7,5 @@ Join our [Discord](https://discord.gg/M3vjtHj) to ask for help or to talk about 
 [[TD Ameritrade Request Limit Details]]
 
 ## Community Created Examples
-* [[Streaming API Example using Producer Consumer Deque with multi-threaded HTTP API Call to get_price_history]]
 * [[Simple Producer Consumer Streaming API Example]]
 * [[Simple Parallel Execution of HTTP Daily Candles Example]] 

@@ -36,7 +36,7 @@ async def read_stream(message_queue):
 # defined as async inside tda-api. Thus, only non-blocking asyncio.Queue methods are used.
 def handler(msg, message_queue):
     
-    # If queue full, remove item to make space. And try again
+    # If queue full, remove item to make space.
     if message_queue.full():
         try:
             # A race condition might cause the Queue to be empty, ignore the resulting exception

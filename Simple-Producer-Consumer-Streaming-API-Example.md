@@ -35,15 +35,16 @@ async def read_stream(message_queue):
 # Cannot use blocking asyncio.Queue methods since add_timesale_equity_handler is not
 # defined as async inside tda-api. Thus, only non-blocking asyncio.Queue methods are used.
 def handler(msg, message_queue):
-    try:
-        message_queue.put_nowait(msg)
-    except asyncio.QueueFull:
+    
+    # If queue full, remove item to make space. And try again
+    if message_queue.full():
         try:
-            # If queue full, remove item to make space. And try again
+            # A race condition might cause the Queue to be empty, ignore the resulting exception
             message_queue.get_nowait()
         except asyncio.QueueEmpty:
             pass
-        message_queue.put_nowait(msg)
+    
+    message_queue.put_nowait(msg)
 
 async def main():
     message_queue = asyncio.Queue(1)

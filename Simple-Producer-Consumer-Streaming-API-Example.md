@@ -17,7 +17,7 @@ client = easy_client(
 stream_client = StreamClient(client, account_id=1111111)
 
 # login to TDA, setup stream, subscribe to streams and add a stream handler
-# this setups up a producer loop, using a deque of size=1 to send date to the consumer
+# this sets up a producer loop, then uses a deque of size=1 to send data to the consumer loop
 async def read_stream(message_queue):
 
     await stream_client.login()

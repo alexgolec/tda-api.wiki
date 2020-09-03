@@ -17,7 +17,6 @@ client = easy_client(
         api_key='11111111',
         redirect_uri='https://localhost:8080',
         token_path='tokens.ini')
-stream_client = StreamClient(client, account_id=1111111)
 
 # asyncio.loop.run_in_executor only accepts *args and not **kwargs. Since client.get_price_history()
 # accepts 8 arguments, this wrapper is used to keep the code cleaner.

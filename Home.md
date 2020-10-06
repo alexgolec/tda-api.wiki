@@ -8,7 +8,7 @@ Join our [Discord](https://discord.gg/M3vjtHj) to ask for help or to talk about 
 * [[TD Ameritrade Request Limit Details]]
 * [[Order Building]]
 * [[Enabling Options]]
-* [[Enabling News Feeds via API]]
+* [[Enabling API News Feeds]]
 
 ## Community Created Examples
 * [[Simple Producer Consumer Streaming API Example]]

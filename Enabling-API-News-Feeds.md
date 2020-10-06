@@ -1,3 +1,1 @@
-Call TD Support and ask to talk to the API team to enable "streamingNews" flag on your account.
-
-Courtesy of @pavan.a
+By default, new accounts that are created on TDA do not have the `streamingNews` authorization on new accounts. You will need to call TOS support at 1-800-669-3900 and ask them to enable the `streamingNews` subscription on the API. Your best bet is to call during market hours since that's when the API team works.

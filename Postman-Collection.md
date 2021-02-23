@@ -32,7 +32,7 @@ Import `tdameritrade-public-example.postman_environment.json` to postman.
 ## Retrieve Access Token and Set refresh_token to TD_REFRESH_TOKEN env
 1. Navigate to `Get Access Token` requests and use the OAuth2 `Get New Access Token`. This will take you through the OAuth2 flow and upon successful login should retrieve the access token and refresh token.
 
-<img src="https://huyzey-public-junk-bucket.s3.us-east-2.amazonaws.com/get-access-token.png">
+
 
 2. Navigate to `Manage Token` to see your refresh_token
 

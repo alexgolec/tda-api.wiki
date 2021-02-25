@@ -36,7 +36,7 @@ Import `tdameritrade-public-example.postman_environment.json` to postman.
 
 2. Navigate to `Manage Token` to see your refresh_token
 
-<img src="https://huyzey-public-junk-bucket.s3.us-east-2.amazonaws.com/manage-env.png">
+<img src="https://huyzey-public-junk-bucket.s3.us-east-2.amazonaws.com/manage-token.png">
 
 3. Set TD_REFRESH_TOKEN env by right clicking on the refresh_token selection from your Manage Token drop-down
 

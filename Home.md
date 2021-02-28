@@ -14,3 +14,7 @@ Join our [Discord](https://discord.gg/M3vjtHj) to ask for help or to talk about 
 * [[Simple Producer Consumer Streaming API Example]]
 * [[Simple Parallel Execution of HTTP Daily Candles Example]] 
 * [[Postman Collection]]
+
+## Other Topics
+
+* [[TDA-Beta-Program]]

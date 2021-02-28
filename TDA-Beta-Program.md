@@ -7,7 +7,7 @@ Beta versions are publicly available, and you don't need to join this program to
 # How to Join
 
 Joining the `tda-api` beta program is easy: 
-1. Join our dedicated [Discord channel](https://discord.gg/8Vf5pbmZtK) where we discuss ongoing beta versions. 
+1. Join our dedicated [Discord channel](https://discord.gg/8Vf5pbmZtK) where we discuss ongoing beta versions and request to be added to the special beta-users role. This role means you will be notified on Discord whenever there's a new version to test. 
 2. Install the latest beta version as follows: 
 
      `pip install --upgrade --pre tda-api`

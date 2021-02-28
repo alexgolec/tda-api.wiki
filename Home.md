@@ -17,4 +17,4 @@ Join our [Discord](https://discord.gg/M3vjtHj) to ask for help or to talk about 
 
 ## Other Topics
 
-* [[TDA-Beta-Program]]
+* [[TDA Beta Program]]

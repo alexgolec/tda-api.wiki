@@ -15,7 +15,8 @@ Create a function named equity_sell_trailingstop in equities.py
 
  Import the equity_sell_trailingstop in your python file 
 
-`from tda.orders.equities import equity_buy_limit, equity_sell_limit, equity_sell_trailingstop
+`
+from tda.orders.equities import equity_buy_limit, equity_sell_limit, equity_sell_trailingstop
 from tda.orders.common import OrderType ,OrderStrategyType , one_cancels_other,first_triggers_second, StopPriceLinkType,StopPriceLinkBasis
 orderTemplate= first_triggers_second(
     equity_buy_limit(stock, quantity, price),

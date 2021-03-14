@@ -13,3 +13,5 @@ Create a function named equity_sell_trailingstop in equities.py
             .set_order_strategy_type(OrderStrategyType.SINGLE)
             .add_equity_leg(EquityInstruction.SELL, symbol, quantity))`
 
+ Import the equity_sell_trailingstop in your python file 
+

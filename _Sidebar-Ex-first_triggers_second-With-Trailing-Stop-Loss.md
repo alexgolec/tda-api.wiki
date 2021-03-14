@@ -26,8 +26,4 @@ orderTemplate= first_triggers_second(
             .set_stop_price_offset(.15) # .15 cent trailing stop 
     )
 )
-order1 = c.place_order(
-    config.account_id,  # account_id
-    orderTemplate
-   
-)`
+`
